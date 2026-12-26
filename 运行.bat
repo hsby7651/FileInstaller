@@ -1,0 +1,1 @@
+pythonw °²×°.py
